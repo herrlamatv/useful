@@ -1,4 +1,5 @@
-> **Disclaimer:** Everything in this repo is provided "as is", without warranty of any kind.                                                                                                                                  
+> How it looked before [[cklick]](https://github.com/herrlamatv/useful/tree/f57b5bb417561617931592f86b97de6ecc7a37bb) (before the cleanup)
+> > **Disclaimer:** Everything in this repo is provided "as is", without warranty of any kind.                                                                                                                                  
 > Use at your own risk. I am not liable for any damage, data loss or other consequences.                                                                                                                                         
 
 ## Useful stuff
